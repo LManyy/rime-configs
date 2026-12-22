@@ -1,6 +1,9 @@
-# 小狼毫/鼠须管配置备份
+# rime配置
 
-C:\Users\Manyy\AppData\Roaming\Rime\tigress.custom.yaml
+## 小狼毫/鼠须管配置备份
+
+tigress.custom.yaml
+
 ```YAML
 patch:
   translator/dictionary: tigress.extended                       # 引入增补自定词典，这个不要改动
@@ -82,7 +85,8 @@ patch:
     '}' : "}"
 ```
 
-C:\Users\Manyy\AppData\Roaming\Rime\tiger.custom.yaml
+tiger.custom.yaml
+
 ```YAML
 patch:
   translator/dictionary: tiger.extended                       #引入增补自定词典，这个不要改动
@@ -164,7 +168,7 @@ patch:
     '}' : "}"
 ```
 
-# 关闭自动清屏（小狼毫、鼠须管、同文输入法）
+## 关闭自动清屏（小狼毫、鼠须管、同文输入法）
 
 ```YAML
 speller:
@@ -173,18 +177,19 @@ speller:
   max_code_length: 0 # 关闭第5码自动上屏
 ```
 
-# 同文输入法拼音反查
+## 同文输入法拼音反查
 
 ```YAML
 reverse_lookup:
-  dictionary: luna_pinyin # old: pinyin_simp, 这里改成luna_pinyin
+  dictionary: pinyin_simp
 ```
 
-# 问题
+## 问题
 
 * MacOS应用（如：Terminal）无法输入中文？
 
   Rime/build/squirrel.yaml中找到Bundle ID，将ascii_mode改成false
+
   以下是常见应用：
     * com.apple.Spotlight
     * com.apple.Terminal
